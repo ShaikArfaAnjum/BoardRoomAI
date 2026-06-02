@@ -1,0 +1,8 @@
+streamlit==1.28.1
+crewai==0.1.0
+groq==0.9.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+reportlab==4.0.9
+requests==2.31.0
+pandas==2.1.0

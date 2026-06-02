@@ -1,0 +1,133 @@
+{
+  "company": "Starbucks",
+  "market": "Premium Coffee Retail & Café Market in India",
+  "budget": 500,
+  "timeline": "1 Year",
+  "question": "Should Starbucks expand aggressively across India over the next 12 months by opening new stores, strengthening local operations, and competing with domestic and international coffee chains to capture a larger share of the growing premium café market?",
+  "timestamp": 1780364582.5422106,
+  "board_reports": {
+    "RESEARCHER": {
+      "analysis": "Analyzing Premium Coffee Retail & Café Market in India for Starbucks reveals an outstanding growth opportunity with a projected CAGR of 13.2%. The Addressable Market (TAM) is currently estimated at $2523.8M. Customer adoption curves are highly favorable for enterprise solutions, supporting a substantial deployment of resources.",
+      "recommendation": "YES",
+      "confidence": 86,
+      "dialogue": "TAM is massive at $2523.8M with a CAGR of 13.2%. Customer demographics align perfectly with Starbucks's value proposition!"
+    },
+    "COMPETITOR": {
+      "analysis": "The competitor landscape in Premium Coffee Retail & Café Market in India is dominated by three entrenched incumbents holding a combined 68% market share. However, they suffer from technological debt and slow product cycles, which leaves a valuable gap for Starbucks's agile solutions.",
+      "recommendation": "MAYBE",
+      "confidence": 87,
+      "dialogue": "Incumbents are slow and heavy, but they do control 68% of the market share. We must move with extreme precision."
+    },
+    "LEGAL": {
+      "analysis": "The regulatory framework in Premium Coffee Retail & Café Market in India is well-established, transparent, and predictable. Standard compliance permits can be obtained within 4-6 months with moderate effort, presenting no significant blocking legal hurdles for Starbucks.",
+      "recommendation": "YES",
+      "confidence": 73,
+      "dialogue": "Regulations are structured and stable. Compliance is standard and manageable within our normal operating guidelines."
+    },
+    "OPERATIONS": {
+      "analysis": "Operational logistics for Starbucks's expansion into Premium Coffee Retail & Café Market in India are highly feasible. We can leverage existing supply networks to reduce setup friction. Key local hires can be onboarded within the first 90 days of green-lighting the project.",
+      "recommendation": "YES",
+      "confidence": 82,
+      "dialogue": "Our operational infrastructure is fully scalable for this. We can leverage standard logistical channels and spin up local offices quickly."
+    },
+    "RISK": {
+      "analysis": "Committing $500M concentration risk to a single expansion target is a high-exposure move. While the opportunity is highly promising, macro-environmental factors necessitate a phased investment plan to protect capital reserves.",
+      "recommendation": "MAYBE",
+      "confidence": 84,
+      "dialogue": "Investing ${budget}M all at once introduces severe concentration risk. I highly advise a phased, milestone-based approach."
+    },
+    "CFO": {
+      "analysis": "The financial model for a $500M investment shows a robust Net Present Value (NPV) with an internal rate of return (IRR) of 24.9%. Payback period is calculated at 1.9 years. We possess sufficient cash reserves to fund this without raising debt.",
+      "recommendation": "YES",
+      "confidence": 82,
+      "dialogue": "Financial projections are outstanding. We see a strong projected IRR of 24.9% and a payback period of just 1.9 years. This is a very efficient deploy of capital."
+    },
+    "CEO": {
+      "analysis": "While the market opportunity is large, operations stresses and CFO warnings on capital concentration warrant caution. We will delay our entry into Premium Coffee Retail & Café Market in India by 6 months to establish local partnerships and secure compliance frameworks.",
+      "recommendation": "DELAY ENTRY",
+      "confidence": 80,
+      "dialogue": "The board has spoken. While the opportunity is massive, we must delay entry to properly mitigate operations bottlenecks and build a phased launch model."
+    }
+  },
+  "transcript": [
+    {
+      "agent_id": "RESEARCHER",
+      "name": "Market Researcher",
+      "icon": "🔵",
+      "color": "#00D4FF",
+      "recommendation": "YES",
+      "confidence": 86,
+      "dialogue": "TAM is massive at $2523.8M with a CAGR of 13.2%. Customer demographics align perfectly with Starbucks's value proposition!",
+      "analysis": "Analyzing Premium Coffee Retail & Café Market in India for Starbucks reveals an outstanding growth opportunity with a projected CAGR of 13.2%. The Addressable Market (TAM) is currently estimated at $2523.8M. Customer adoption curves are highly favorable for enterprise solutions, supporting a substantial deployment of resources."
+    },
+    {
+      "agent_id": "COMPETITOR",
+      "name": "Competitive Intelligence",
+      "icon": "🟡",
+      "color": "#FFB800",
+      "recommendation": "MAYBE",
+      "confidence": 87,
+      "dialogue": "Incumbents are slow and heavy, but they do control 68% of the market share. We must move with extreme precision.",
+      "analysis": "The competitor landscape in Premium Coffee Retail & Café Market in India is dominated by three entrenched incumbents holding a combined 68% market share. However, they suffer from technological debt and slow product cycles, which leaves a valuable gap for Starbucks's agile solutions."
+    },
+    {
+      "agent_id": "LEGAL",
+      "name": "General Counsel",
+      "icon": "⚖️",
+      "color": "#9E9E9E",
+      "recommendation": "YES",
+      "confidence": 73,
+      "dialogue": "Regulations are structured and stable. Compliance is standard and manageable within our normal operating guidelines.",
+      "analysis": "The regulatory framework in Premium Coffee Retail & Café Market in India is well-established, transparent, and predictable. Standard compliance permits can be obtained within 4-6 months with moderate effort, presenting no significant blocking legal hurdles for Starbucks."
+    },
+    {
+      "agent_id": "OPERATIONS",
+      "name": "Chief Operating Officer",
+      "icon": "⚙️",
+      "color": "#00FF88",
+      "recommendation": "YES",
+      "confidence": 82,
+      "dialogue": "Our operational infrastructure is fully scalable for this. We can leverage standard logistical channels and spin up local offices quickly.",
+      "analysis": "Operational logistics for Starbucks's expansion into Premium Coffee Retail & Café Market in India are highly feasible. We can leverage existing supply networks to reduce setup friction. Key local hires can be onboarded within the first 90 days of green-lighting the project."
+    },
+    {
+      "agent_id": "RISK",
+      "name": "Chief Risk Officer",
+      "icon": "🔴",
+      "color": "#FF6B6B",
+      "recommendation": "MAYBE",
+      "confidence": 84,
+      "dialogue": "Investing ${budget}M all at once introduces severe concentration risk. I highly advise a phased, milestone-based approach.",
+      "analysis": "Committing $500M concentration risk to a single expansion target is a high-exposure move. While the opportunity is highly promising, macro-environmental factors necessitate a phased investment plan to protect capital reserves."
+    },
+    {
+      "agent_id": "CFO",
+      "name": "Chief Financial Officer",
+      "icon": "💰",
+      "color": "#FFD700",
+      "recommendation": "YES",
+      "confidence": 82,
+      "dialogue": "Financial projections are outstanding. We see a strong projected IRR of 24.9% and a payback period of just 1.9 years. This is a very efficient deploy of capital.",
+      "analysis": "The financial model for a $500M investment shows a robust Net Present Value (NPV) with an internal rate of return (IRR) of 24.9%. Payback period is calculated at 1.9 years. We possess sufficient cash reserves to fund this without raising debt."
+    },
+    {
+      "agent_id": "CEO",
+      "name": "Chief Executive Officer",
+      "icon": "🎯",
+      "color": "#FFD700",
+      "recommendation": "DELAY ENTRY",
+      "confidence": 80,
+      "dialogue": "The board has spoken. While the opportunity is massive, we must delay entry to properly mitigate operations bottlenecks and build a phased launch model.",
+      "analysis": "While the market opportunity is large, operations stresses and CFO warnings on capital concentration warrant caution. We will delay our entry into Premium Coffee Retail & Café Market in India by 6 months to establish local partnerships and secure compliance frameworks."
+    }
+  ],
+  "consensus_metrics": {
+    "opportunity_score": 74,
+    "risk_mitigation_score": 73,
+    "market_readiness": 82,
+    "financial_feasibility": 100
+  },
+  "ceo_decision": "DELAY ENTRY",
+  "ceo_confidence": 80,
+  "ceo_rationale": "While the market opportunity is large, operations stresses and CFO warnings on capital concentration warrant caution. We will delay our entry into Premium Coffee Retail & Café Market in India by 6 months to establish local partnerships and secure compliance frameworks."
+}
